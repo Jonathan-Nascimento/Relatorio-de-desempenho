@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Relatórios gerados (para não sujar o git)
+*.html
+
+# Ambientes virtuais
+venv/
+.venv/
